@@ -656,3 +656,9 @@ nav:
           - "SonicWall Gen 6 Firewall End-of-Life (EOL) Security Warning": 2026/Week47/SonicWall.md
           - "Exploitation of Critical Cisco Expressway Remote Code Execution Vulnerability (CVE-2026-76466)": 2026/Week47/Cisco.md
           - "FaceStealer – North Korean Cryptocurrency Theft and Social Engineering Campaign": 2026/Week47/FaceStealer.md
+      - "December":
+        - "week48":
+          - "Autonomous AI-Agent Cyberattacks in Italy and Switzerland": 2026/Week48/AutonomousAI.md
+          - "US Water Sector Supply-Chain Exposure (Securin \"Water Supply Chain Watch\")": 2026/Week48/Water.md
+          - "Website-Based iPhone Malware Attacks (Coruna and DarkSword) and WhatsApp's Forced iOS Updates": 2026/Week48/iPhone.md
+          - "CyberAv3ngers (TGR-STA-1128) Multivendor PLC Targeting of US Water Systems": 2026/Week48/CyberAv3ngers.md

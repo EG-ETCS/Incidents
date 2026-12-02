@@ -8,44 +8,44 @@ hide:
  
 <div class="grid cards" markdown>
 
--   ![](2026/Week47/images/GLiNet.png){.index-card__img}
+-   ![](2026/Week48/images/AutonomousAI.png){.index-card__img}
 
-    **GL.iNet GoodCloud Cloud Management Platform Exploitation – Router and KVM Malware Infection**
+    **Autonomous AI-Agent Cyberattacks in Italy and Switzerland**
 
-    **Cloud Management Exploitation**{.cve-chip} **Router and KVM Malware**{.cve-chip} **Remote Command Execution**{.cve-chip}
+    **AI-Agent Exploitation**{.cve-chip} **Agentic Offensive Frameworks**{.cve-chip} **Critical Infrastructure**{.cve-chip}
 
-    Attackers abused an authorization flaw in GL.iNet GoodCloud to send malicious management messages to routers and KVM devices, leading to malware deployment and unauthorized remote access. The affected device count remains unknown.
+    Italy's CSIRT and Switzerland's NCSC warned that autonomous AI agents are rapidly locating exposed systems, exploiting weaknesses, and adapting to defenses, with confirmed compromises affecting critical-infrastructure operators.
 
-    [Read more →](2026/Week47/GLiNet.md){.index-card__cta}
+    [Read more →](2026/Week48/AutonomousAI.md){.index-card__cta}
 
--   ![](2026/Week47/images/SonicWall.png){.index-card__img}
+-   ![](2026/Week48/images/Water.png){.index-card__img}
 
-    **SonicWall Gen 6 Firewall End-of-Life (EOL) Security Warning**
+    **US Water Sector Supply-Chain Exposure (Securin "Water Supply Chain Watch")**
 
-    **End-of-Life Firewalls**{.cve-chip} **Unsupported SonicOS 6.x**{.cve-chip} **Network Security Risk**{.cve-chip}
+    **Water Sector Security**{.cve-chip} **Supply-Chain Exposure**{.cve-chip} **Industrial Control Systems**{.cve-chip}
 
-    SonicWall Gen 6 and 6.5 firewalls running SonicOS 6.x will no longer receive security updates. SonicWall recommends replacing them with supported Gen 8 devices.
+    A Securin study found more vulnerabilities than public records show across 236 water-sector technology vendors, including 20 exploited flaws missing from CISA's KEV catalog and widespread exposure through poorly secured controllers and cellular modems.
 
-    [Read more →](2026/Week47/SonicWall.md){.index-card__cta}
+    [Read more →](2026/Week48/Water.md){.index-card__cta}
 
--   ![](2026/Week47/images/Cisco.png){.index-card__img}
+-   ![](2026/Week48/images/iPhone.png){.index-card__img}
 
-    **Exploitation of Critical Cisco Expressway Remote Code Execution Vulnerability (CVE-2026-76466)**
+    **Website-Based iPhone Malware Attacks (Coruna and DarkSword) and WhatsApp's Forced iOS Updates**
 
-    **CVE-2026-76466**{.cve-chip} **Remote Code Execution**{.cve-chip} **Cisco Expressway**{.cve-chip}
+    **iOS Malware**{.cve-chip} **Website-Based Exploitation**{.cve-chip} **Mobile Supply-Chain Attacks**{.cve-chip}
 
-    Attackers exploited a critical Cisco Expressway flaw to gain root access on four devices, move from internet-facing systems to internal cluster nodes, and conduct reconnaissance.
+    WhatsApp warned iPhone users to update iOS after malware reportedly exploited older versions through malicious websites. Coruna and DarkSword have been used in mobile supply-chain and ad-based campaigns to steal credentials and cryptocurrency wallet data.
 
-    [Read more →](2026/Week47/Cisco.md){.index-card__cta}
+    [Read more →](2026/Week48/iPhone.md){.index-card__cta}
 
--   ![](2026/Week47/images/FaceStealer.png){.index-card__img}
+-   ![](2026/Week48/images/CyberAv3ngers.png){.index-card__img}
 
-    **FaceStealer – North Korean Cryptocurrency Theft and Social Engineering Campaign**
+    **CyberAv3ngers (TGR-STA-1128) Multivendor PLC Targeting of US Water Systems**
 
-    **Cryptocurrency Theft**{.cve-chip} **Social Engineering**{.cve-chip} **Deepfake Impersonation**{.cve-chip}
+    **Iran-Linked Threat Group**{.cve-chip} **Operational Technology**{.cve-chip} **PLC Manipulation**{.cve-chip}
 
-    The campaign reportedly stole more than $400 million in cryptocurrency using hijacked accounts, fake video meetings, deepfake impersonation, and malware disguised as technical fixes.
+    Unit 42 reported that CyberAv3ngers built multivendor PLC infrastructure over 18 months to reach internet-exposed water and wastewater controllers, with the ability to extract project files, alter control logic, and manipulate operator displays.
 
-    [Read more →](2026/Week47/FaceStealer.md){.index-card__cta}
+    [Read more →](2026/Week48/CyberAv3ngers.md){.index-card__cta}
 
 </div>
